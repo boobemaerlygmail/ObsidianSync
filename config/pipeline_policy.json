@@ -1,0 +1,35 @@
+{
+  "version": "2.0",
+  "description": "Пользовательская политика единого системного контура (редактируется без правки Python-кода)",
+  "concurrency": {
+    "use_lock": true
+  },
+  "stages": {
+    "hygiene_and_storage": true,
+    "finance_ssot": true,
+    "planning_and_goals": true,
+    "structuring_and_schedule": true,
+    "quality_gate": true,
+    "advisory_engine": true
+  },
+  "finance": {
+    "default_full_year": false,
+    "historical_stop_loss_min_txs": 5,
+    "archive_legacy_registry_before_replace": true
+  },
+  "planning": {
+    "task_lookback_days": 7,
+    "max_paused_warning_threshold": 12
+  },
+  "advisory": {
+    "max_items_per_priority": 5,
+    "include_salary_accruals": true,
+    "include_kaizen_alerts": true,
+    "include_goal_cascade": true,
+    "include_car_maintenance": true,
+    "include_control_and_paused": true
+  },
+  "hygiene": {
+    "enforce_unique_h2_headings": true
+  }
+}

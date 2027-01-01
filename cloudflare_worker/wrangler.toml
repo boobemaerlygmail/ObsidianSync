@@ -1,0 +1,11 @@
+name = "obsidian-reminders-24x7"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+
+[triggers]
+crons = ["* * * * *"]
+
+[[kv_namespaces]]
+binding = "REMINDERS_KV"
+id = "a37ff569e8c4458bb3bd666f9dc6c7ba"
